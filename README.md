@@ -81,8 +81,8 @@ Surgical-Smoke-Removal/
 ├── requirements.txt
 │
 ├── results/
-│   ├── metrics/
-│   └── summaries/
+│  ├── .gitkeep
+    └── Desmoke_results.zip
 │
 └── figures/
     ├── comparison/
