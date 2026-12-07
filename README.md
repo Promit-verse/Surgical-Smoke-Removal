@@ -72,8 +72,7 @@ The methods were evaluated using the following metrics:
 Computational performance was also analyzed through processing time per image at different resolutions.
 
 ## Repository Structure
-
-```text
+```
 Surgical-Smoke-Removal/
 │
 ├── README.md
@@ -81,15 +80,23 @@ Surgical-Smoke-Removal/
 ├── requirements.txt
 │
 ├── results/
-│  ├── .gitkeep
-    └── Desmoke_Results.zip
+│   └── Desmoke_Results.zip
 │
 └── figures/
+    │
     ├── comparison/
+    │   ├── baseline_vs_modified_metrics.png
+    │   ├── bit_depth_psnr_comparison.png
+    │   ├── dcp_patch_size_sweep.png
+    │   ├── visual_comparison_501.png
+    │   └── visual_comparison_214.png
+    │
     ├── success_cases/
+    │   └── success_cases.png
+    │
     └── failure_cases/
+        └── failure_cases.png
 ```
-
 *The directory structure may be adjusted according to the files uploaded to the repository.*
 
 ## Installation and Requirements
