@@ -82,7 +82,7 @@ Surgical-Smoke-Removal/
 │
 ├── results/
 │  ├── .gitkeep
-    └── Desmoke_results.zip
+    └── Desmoke_Results.zip
 │
 └── figures/
     ├── comparison/
